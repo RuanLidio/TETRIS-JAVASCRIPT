@@ -1,0 +1,227 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pixelify Sans", sans-serif;
+}
+body{
+    background-image: url(assets/fundo.png);
+    background-position: center;
+    background-size: 100%;
+}
+
+button {
+    cursor: pointer;
+}
+button:disabled{
+    cursor: not-allowed;
+    opacity: 0.7;
+
+
+}
+body {
+    height: 100vh;
+}
+.all-content {
+    display: flex;
+    justify-content: center;
+
+}
+.container{
+    padding: 16px;
+    width: 100%;
+    height: 80vh;
+    margin-top: 5%;
+
+}
+.menu-buttons{
+    position: absolute;
+    align-self: center;
+    justify-self: center;
+    padding-bottom: 20px;
+    width: 400px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.menu-buttons button {
+    border: none;
+    font-size: 20px;
+    background: linear-gradient(to right, rgb(8, 8, 108), rgb(14, 83, 144));
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border-radius: 5px;
+    height: 40px;
+
+     transition: opacity 0.5s ease;
+    
+}
+.menu-buttons button:hover{
+    background: linear-gradient(to right, rgb(49, 49, 250), rgb(56, 56, 238));
+}
+.content-container{
+    display: flex;
+    margin-top: 50px;
+  
+    align-self: center;
+    justify-self: center;
+
+}
+.grid {
+    width: 300px;
+    aspect-ratio: 1 / 2;
+    height: 600px;
+    background: linear-gradient(to left, rgba(255, 255, 255, 0.507), rgba(255, 242, 242, 0.09));
+    display: flex;
+    flex-wrap: wrap;
+    margin-left:0;
+
+}
+.grid div{
+    width: 30px;
+    height: 30px;
+    background-color: transparent;
+    border: 1px solid rgb(0, 0, 0);
+}
+
+.content-right{
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+}
+
+.mini-grid {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.459),rgba(255, 255, 255, 0.082));
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.mini-grid div {
+    width: 20px;
+    height: 20px;
+    border: 1px solid black;
+}
+
+ h1 {
+    justify-self: center;
+    margin-right: -20px;
+    font-size: 40px;
+    width: 150px;
+    height: 200px;
+    color: white;
+} 
+
+.shapePainted {
+    background: red;
+    border: 4px solid black;
+}
+#filled-div{
+    background-color: transparent;
+}
+.nextPainted {
+    background-color: red ;
+    border: 1px solid black;
+}
+
+.blue {
+    background: linear-gradient(to right, blue, rgb(78, 84, 241));
+}
+.green {
+    background: linear-gradient(to right, rgb(9, 255, 0), rgb(98, 255, 93));
+}
+.red {
+    background: linear-gradient(to right, rgb(255, 0, 0), rgb(255, 80, 80));
+
+}
+
+.orange{
+    background: linear-gradient(to right, rgb(255, 132, 0), rgb(255, 156, 75));
+
+}
+.yellow {
+    background: linear-gradient(to right, rgb(251, 255, 0), rgb(255, 246, 74));
+
+}
+@media (max-width: 560px){
+    * {
+        margin: 0; 
+    }
+    .grid {
+    display: flex;
+    align-self: center;
+    justify-content: left;
+    width: 200px;
+    aspect-ratio: 1 / 2;
+    height: 400px;
+    margin: 1px auto
+
+}
+
+.grid div{
+    width: 20px;
+    height: 20px;
+
+}
+.content-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap; /* ESSENCIAL */
+}
+
+    /* .content-right{
+        width: 100px;
+        height: 100px;
+        position: absolute;
+        top: 10px;
+        right: 12%;
+
+    }
+    .container{
+        width: 100%;
+    }
+    h1 {
+        font-size: 25px;
+        position: absolute;
+        top: 29em;
+        left: -9em;
+        
+
+    }
+    .menu-buttons{
+        position:absolute;
+        left: 10%;
+        top:4%;
+    }
+    .score{
+        margin-left: 0;
+    }
+    .content-container{
+
+        display: block;
+        justify-self: center;
+        margin: 20% auto;
+    }
+    .all-content{
+        height: 100%;
+        width: 100%;
+    }
+    .grid {
+        margin: 70px auto;
+    }
+    .mini-grid {
+    width: 90px;
+    height: 90px;
+    background-color: green;
+    display: flex;
+    flex-wrap: wrap;
+    }
+
+    .mini-grid div {
+    width: 15px;
+    height: 15px;
+    } */
+}
